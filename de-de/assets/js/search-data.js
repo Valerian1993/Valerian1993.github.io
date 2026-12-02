@@ -1,7 +1,7 @@
 
 const currentUrl = window.location.href;
-const siteUrl = "https://Valerian1993.github.io";
-let updatedUrl = currentUrl.replace("https://Valerian1993.github.io", "");
+const siteUrl = "https://valerian-thielicke-witt.de";
+let updatedUrl = currentUrl.replace("https://valerian-thielicke-witt.de", "");
 if (currentUrl.length == updatedUrl.length && currentUrl.startsWith("http://127.0.0.1")) {
   const otherSiteUrl = siteUrl.replace("localhost", "127.0.0.1");
   updatedUrl = currentUrl.replace(otherSiteUrl + "", "");

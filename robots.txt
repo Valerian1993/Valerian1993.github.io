@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://Valerian1993.github.io/sitemap.xml
+Sitemap: https://valerian-thielicke-witt.de/sitemap.xml
