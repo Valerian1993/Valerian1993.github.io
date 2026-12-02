@@ -14,8 +14,8 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-sobre",
-    title: "sobre",
+    id: "nav-über",
+    title: "Über",
     section: "Menu de navegação",
     handler: () => {
       window.location.href = "/de-de/";
