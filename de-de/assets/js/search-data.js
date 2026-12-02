@@ -55,9 +55,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/de-de/cv/";
           },
-        },{id: "nav-ensino",
-          title: "ensino",
-          description: "Materiais de cursos que você ministrou. Substitua esse texto com sua descrição.",
+        },{id: "nav-lehre",
+          title: "Lehre",
+          description: "Kurse und Materialien",
           section: "Menu de navegação",
           handler: () => {
             window.location.href = "/de-de/teaching/";
