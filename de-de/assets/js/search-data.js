@@ -34,12 +34,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/de-de/publications/";
           },
-        },{id: "nav-projetos",
-          title: "projetos",
+        },{id: "nav-projekte",
+          title: "Projekte",
           description: "Uma crescente coleção de seus projetos interessantes.",
           section: "Menu de navegação",
           handler: () => {
-            window.location.href = "/de-de/projects/";
+            window.location.href = "/de-de/projekte/";
           },
         },{id: "nav-repositórios",
           title: "repositórios",
