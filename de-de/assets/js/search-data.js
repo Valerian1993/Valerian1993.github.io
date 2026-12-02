@@ -14,8 +14,8 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-über",
-    title: "Über",
+    id: "nav-sobre",
+    title: "sobre",
     section: "Menu de navegação",
     handler: () => {
       window.location.href = "/de-de/";
@@ -27,19 +27,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/de-de/blog/";
           },
-        },{id: "nav-veröffentlichungen",
-          title: "Veröffentlichungen",
-          description: "Veröffentlichungen in der richten Chronologie. gerado pelo jekyll-scholar.",
+        },{id: "nav-publicações",
+          title: "publicações",
+          description: "publicações por categoria em ordem cronológica reversa. gerado pelo jekyll-scholar.",
           section: "Menu de navegação",
           handler: () => {
             window.location.href = "/de-de/publications/";
           },
-        },{id: "nav-projekte",
-          title: "Projekte",
+        },{id: "nav-projetos",
+          title: "projetos",
           description: "Uma crescente coleção de seus projetos interessantes.",
           section: "Menu de navegação",
           handler: () => {
-            window.location.href = "/de-de/projekte/";
+            window.location.href = "/de-de/projects/";
           },
         },{id: "nav-repositórios",
           title: "repositórios",
@@ -55,9 +55,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/de-de/cv/";
           },
-        },{id: "nav-lehre",
-          title: "Lehre",
-          description: "Kurse und Materialien",
+        },{id: "nav-ensino",
+          title: "ensino",
+          description: "Materiais de cursos que você ministrou. Substitua esse texto com sua descrição.",
           section: "Menu de navegação",
           handler: () => {
             window.location.href = "/de-de/teaching/";
