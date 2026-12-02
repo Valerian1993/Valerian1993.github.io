@@ -2,8 +2,8 @@
 page_id: publications
 layout: page
 permalink: /publications/
-title: publicações
-description: publicações por categoria em ordem cronológica reversa. gerado pelo jekyll-scholar.
+title: Veröffentlichungen
+description: Veröffentlichungen in der richten Chronologie. gerado pelo jekyll-scholar.
 nav: true
 nav_order: 2
 ---
