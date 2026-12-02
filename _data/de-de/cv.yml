@@ -1,101 +1,147 @@
-- title: Informações Gerais
+- title: Allgemeine Angaben
   type: map
   contents:
-    - name: Nome Completo
-      value: Albert Einstein
-    - name: Data de Nascimento
-      value: 14 de março de 1879
-    - name: Idiomas
-      value: Inglês, Alemão
+    - name: Name
+      value: Dr. Valerian Thielicke-Witt (bis 2023 Valerian Thielicke)
+    - name: Position
+      value: Projektleiter und wissenschaftlicher Mitarbeiter, Lehrstuhl für Politische Theorie und Ideengeschichte, Universität Rostock
+    - name: E-Mail
+      value: valerian.thielicke-witt@uni-rostock.de
+    - name: ORCID
+      value: 0000-0001-5080-1752
 
-- title: Educação
+- title: Akademische Laufbahn
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurique, Suíça
-      year: 1905
+    - title: Projektleiter im DFG-Projekt „Politisches Denken der arabischen Linken im Maghreb“
+      institution: Lehrstuhl für Politische Theorie und Ideengeschichte, Universität Rostock
+      year: 2025 – heute
       description:
-        - Descrição 1.
-        - Descrição 2.
-        - title: Descrição 3.
-          contents:
-            - Sub-descrição 1.
-            - Sub-descrição 2.
-    - title: Diploma de ensino federal
-      institution: Eidgenössische Technische Hochschule, Zurique, Suíça
-      year: 1900
+        - DFG-Projektnummer 541767981, alleiniger Antragsteller
+    - title: Wissenschaftlicher Mitarbeiter
+      institution: Lehrstuhl für Politische Theorie und Ideengeschichte, Universität Rostock
+      year: 2019 – 2024
       description:
-        - Descrição 1.
-        - Descrição 2.
+        - Lehrstuhlinhaber ehem. Prof. Dr. Yves Bizeul († 2019), heute Prof. Dr. Alexander Weiß
+    - title: Wissenschaftlicher Mitarbeiter und Kollegiat
+      institution: DFG-Graduiertenkolleg „Deutungsmacht – Religion und belief systems in Deutungsmachtkonflikten“, Universität Rostock
+      year: 2017 – 2019
+    - title: Wissenschaftliche Hilfskraft (Projektstelle)
+      institution: Lehrstuhl für Vergleichende Regierungslehre, Universität Rostock
+      year: 2015 – 2016
 
-- title: Experiência
+- title: Ausbildung
   type: time_table
   contents:
-    - title: Professor de Física Teórica
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
+    - title: Promotion in der Politikwissenschaft (summa cum laude)
+      institution: Universität Rostock
+      year: 2017 – 2021
       description:
-        - Descrição 1.
-        - Descrição 2.
-        - title: Descrição 3.
-          contents:
-            - Sub-descrição 1.
-            - Sub-descrição 2.
-    - title: Professor Visitante
-      institution: California Institute of Technology, Pasadena, Califórnia, EUA
-      year: 1933
-      description:
-        - Descrição 1.
-        - Descrição 2.
+        - "Dissertation: Zwischen Laïcité und Theokratie? – eine Analyse des Konflikts zwischen islamistischen und säkularen Akteuren in Tunesien"
+        - "Betreuer: Prof. Dr. Yves Bizeul († 2019), danach Prof. Dr. Wolfgang Muno; Zweitbetreuer: Prof. Dr. Klaus Hock"
+    - title: M.A. Politikwissenschaft mit Schwerpunkt Area Studies
+      institution: Universität Rostock
+      year: 2015 – 2017
+    - title: B.A. Politikwissenschaft und Philosophie
+      institution: Universität Regensburg
+      year: 2012 – 2015
 
-    - title: Diretor
-      institution: Kaiser Wilhelm Institute for Physics, Berlim, Alemanha.
-      year: 1917-1933
-
-    - title: Professor de Física Teórica
-      institution: Karl-Ferdinand University, Praga, Tchecoslováquia
-      year: 1911 - 1917
-      description:
-
-    - title: Professor Associado de Física Teórica
-      institution: University of Zurich, Zurique, Suíça
-      year: 1909 - 1911
-
-- title: Projetos de Código Aberto
+- title: Auslandsaufenthalte
   type: time_table
   contents:
-    - title: <a href="https://github.com/george-gca/multi-language-al-folio">multi-language-al-folio</a>
-      year: 2023-atual
-      description: Uma variação do tema al-folio com suporte a múltiplos idiomas.
+    - title: Gastdozent (Erasmus+)
+      institution: Universität Granada, Spanien
+      year: 2026
+    - title: Forschungsaufenthalte in Marokko und Tunesien
+      institution: Feldforschung für das DFG-Projekt in verschiedenen Städten
+      year: 2025
+    - title: Gastwissenschaftler
+      institution: Universität Havanna, Kuba
+      year: 2023
+    - title: Forschungsaufenthalt und Intensivsprachkurs (Arabisch / tunesisches Derja)
+      institution: Frankreich und Tunesien
+      year: 2018
+    - title: Mehrere Aufenthalte in Tunesien im Rahmen internationaler Gewerkschaftszusammenarbeit
+      institution: IG Metall – FGME/UGTT
+      year: 2016 – 2017
+    - title: Forschungsaufenthalt und Tagungsteilnahme; Praktikum im Regionalbüro der Friedrich-Ebert-Stiftung in Tunis
+      institution: Universität La Manouba, Tunesien
+      year: 2016
 
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-atual
-      description: Um tema Jekyll bonito, simples, limpo e responsivo para acadêmicos.
-
-- title: Honrarias e Prêmios
-  type: time_table
-  contents:
-    - year: 1921
-      items:
-        - Prêmio Nobel de Física
-        - Medalha Matteucci
-    - year: 2029
-      items:
-        - Medalha Max Planck
-
-- title: Interesses Acadêmicos
-  type: nested_list
-  contents:
-    - title: Tópico 1.
-      items:
-        - Descrição 1.
-        - Descrição 2.
-    - title: Tópico 2.
-      items:
-        - Descrição 1.
-        - Descrição 2.
-
-- title: Outros Interesses
+- title: Eingeworbene Drittmittel
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - "DFG-Projekt 541767981 „Vergleich des Politischen Denkens der arabischen Linken im Maghreb on the ground mit der Intellektuellendebatte“, alleiniger Antragsteller, 2025–2027, 374.537 Euro"
+    - "Fritz Thyssen Stiftung, Tagungsförderung „Politische Theorie nach dem Eurozentrismus“ (mit Dennis Bastian Rudolf, Alexander Weiß und Rieke Trimçev), Rostock, März 2024, 15.000 Euro"
+    - "Open University „Umkämpfte Begriffe“ (mit Dennis Bastian Rudolf, Christian Pfeiffer und Alexander Weiß), Universität Rostock, 2023, 9.667 Euro"
+    - "„Generative Künstliche Intelligenzen, kultureller Kontext und Diskriminierung“, alleiniger Antragsteller, Interdisziplinäre Fakultät der Universität Rostock, 2025, 2.583 Euro"
+    - "„Non-Western Criticisms of Western Liberal Democracy“ (mit Alexander Weiß), Interdisziplinäre Fakultät der Universität Rostock, 3.060 Euro"
+
+- title: Preise und Stipendien
+  type: time_table
+  contents:
+    - title: Lehrpreis der Wirtschafts- und Sozialwissenschaftlichen Fakultät, Universität Rostock
+      year: 2025
+    - title: Auslandsförderung der Friedrich-Ebert-Stiftung
+      year: 2016
+    - title: Stipendium der Grundförderung der Friedrich-Ebert-Stiftung
+      year: 2012 – 2017
+
+- title: Ausgewählte Vorträge
+  type: list
+  contents:
+    - "Democracy and Religion – Insights from the Maghrebi Left, Theoriekongress der DVPW, Passau, Oktober 2026"
+    - "The postcolonial situation and the public sphere in authoritarian contexts and failed states: reflections on the situation in the Maghreb, Tagung der DVPW-Sektion Politische Theorie, Erlangen, September 2025"
+    - "The Maghrebi left and Islam – between context and strategy, ECPR General Conference, Thessaloniki, August 2025"
+    - "Logical fallacies in democratic theory or how dialectical logic may help, ECPR General Conference, Dublin, August 2024"
+    - "Comparing Concepts of Shura – Insights for a further Deparochialization of Democracy, ECPR General Conference, Dublin, August 2024"
+    - "Einführungsvortrag (mit D. Rudolf, A. Weiß, R. Trimçev), Sektionstagung „Politische Theorie nach dem Eurozentrismus“, DVPW-Sektion Politische Theorie, Rostock, März 2024"
+    - "Repression in Democratic Societies, Gastvortrag, Universität Havanna, März 2023"
+    - "The conflict between religious and secular parties in the MENA region, Deutscher Orientalistentag (DOT), FU Berlin, September 2022"
+    - "Andrei Platonov and the conundrum of the human condition, ECPR General Conference, Innsbruck, August 2022"
+    - "„Laizität“ in Tunesien – der Konflikt um die Stellung der Religion in Tunesien nach 2011, Jahrestagung von CrossArea e.V., Universität Duisburg-Essen, November 2018"
+    - "Warum überhaupt von kultureller Identität sprechen? Ein politischer Kampfbegriff in Polen und Tunesien (mit D. Mohr), Arbeitskreis „Politik und Kultur“ der DVPW, Rostock, Juli 2018"
+    - "The Insufficiencies of Mouffe's Concept of Identity and radical negativity in the analysis of Heine's „Deutschland. Ein Wintermärchen“, Internationale TAELS-Konferenz, November 2017"
+
+- title: Organisierte Panels
+  type: list
+  contents:
+    - "Backsliding, Resilience, Renewal? Democracy in Eras of Transformation (mit A. Weiß und J. Folkerts), Theoriekongress der DVPW, Passau, Oktober 2026"
+    - "Exploring Islamic Political Thought: Topics, Sources, Methods and Concepts (mit K. Gogos), ECPR General Conference, Thessaloniki, August 2025"
+    - "Ignored Authors, Marginalized Documents. Diachronic Simultaneities and Discontinuities in the History of Political Thought (mit D. Rudolf und C. Ruvituso), DVPW-Kongress, online, September 2021"
+
+- title: Wissenschaftstransfer
+  type: list
+  contents:
+    - "Seit 2024 regelmäßige Begleitung von Schüler:innengruppen beim Schnupperstudium an der Universität Rostock"
+    - "„Darf man in ausländische Konflikte eingreifen? Ukraine, Syrien, Arabischer Frühling“, Philosophisches Café der Oberstufe der Europaschule Teterow, April 2024"
+    - "„Syrien – ein Land im Krieg und die Folgen“, Vortrag und Publikumsgespräch in Loitz, Demokratieladen Anklam, Landeszentrale für politische Bildung (LpB) Mecklenburg-Vorpommern, April 2023"
+    - "„(K)ein Platz für Politik“, Podiumsdiskussion der LpB MV zur WM in Katar, November 2022"
+    - "Interview: <a href=\"https://heulermagazin.de/2022/06/17/was-interessiert-sie-an-ihrer-wissenschaft-herr-thielicke/\">Was interessiert Sie an Ihrer Wissenschaft, Herr Thielicke?</a>, Heuler – Das Studierendenmagazin, 2022"
+    - "Drei Workshopeinheiten für das Seminar „Kulturen der Welt – Maghreb“, Akademie der Diözese Hildesheim, Goslar, September 2020"
+    - "Podcastfolge „Wie mächtig ist Mecklenburg-Vorpommern?“ (mit F. Witthuhn) für die LpB MV, Juli 2020"
+    - "„Gesellschaft und Konformität – wieso fällt unserer Gesellschaft Diversity so schwer?“, 24h-Vorlesung des AStA Rostock, Mai 2020"
+    - "Workshop „Feindbilder und Streitkultur. Konflikte um Identität“ (mit D. Mohr), Summer School des DFG-Graduiertenkollegs Deutungsmacht, Rostock, September 2019"
+
+- title: Selbstverwaltung und Mitgliedschaften
+  type: list
+  contents:
+    - "Mitglied im Wissenschaftlichen Personalrat; Leiter der AG Diversity, Chancengleichheit und Interkulturalität"
+    - "Mitglied der Kommission für Chancengleichheit und Vielfalt der Universität Rostock; kooptiertes Mitglied der Senatskommission Strukturfragen"
+    - "Berufener Prüfer für die Staatsexamensprüfung Lehramt Sozialkunde in Mecklenburg-Vorpommern"
+    - "Gutachter für internationale Fachzeitschriften, z. B. Society, AI & Society, Societies, Religions, International Journal of Qualitative Methods"
+    - "Mitgliedschaften: Deutsche Vereinigung für Politikwissenschaft (DVPW), CrossArea e.V."
+
+- title: Sprachen
+  type: map
+  contents:
+    - name: Deutsch
+      value: Erstsprache
+    - name: Englisch
+      value: verhandlungssicher (C2)
+    - name: Französisch
+      value: fließend (C1)
+    - name: Arabisch
+      value: Tunesischer Dialekt fließend (B2+/C1), Hocharabisch (B1+)
+    - name: Italienisch, Russisch
+      value: Grundkenntnisse (A1)

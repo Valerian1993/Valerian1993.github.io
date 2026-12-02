@@ -2,8 +2,8 @@
 page_id: publications
 layout: page
 permalink: /publications/
-title: Veröffentlichungen
-description: Veröffentlichungen in der richten Chronologie. gerado pelo jekyll-scholar.
+title: Publikationen
+description: Publikationen in umgekehrt chronologischer Reihenfolge. Über „DOI“ gelangen Sie zur Verlagsversion; Open-Access-Titel sind gekennzeichnet.
 nav: true
 nav_order: 2
 ---
