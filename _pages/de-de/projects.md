@@ -1,8 +1,8 @@
 ---
 page_id: projects
 layout: page
-title: projetos
-permalink: /projects/
+title: Projekte
+permalink: /projekte/
 description: Uma crescente coleção de seus projetos interessantes.
 nav: true
 nav_order: 3
