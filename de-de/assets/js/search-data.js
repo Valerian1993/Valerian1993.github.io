@@ -27,9 +27,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/de-de/blog/";
           },
-        },{id: "nav-publicações",
-          title: "publicações",
-          description: "publicações por categoria em ordem cronológica reversa. gerado pelo jekyll-scholar.",
+        },{id: "nav-veröffentlichungen",
+          title: "Veröffentlichungen",
+          description: "Veröffentlichungen in der richten Chronologie. gerado pelo jekyll-scholar.",
           section: "Menu de navegação",
           handler: () => {
             window.location.href = "/de-de/publications/";
