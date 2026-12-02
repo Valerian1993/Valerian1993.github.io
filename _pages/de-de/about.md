@@ -30,7 +30,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Ich bin Politikwissenschaftler am Lehrstuhl für Politische Theorie und Ideengeschichte der [Universität Rostock](https://www.ipv.uni-rostock.de/lehrstuehle-und-personal/politische-theorie-und-ideengeschichte/mitarbeiterinnen/valerian-thielicke-ma/). Meine Arbeit verbindet **Politische Theorie, Ideengeschichte und Area Studies**, mit einem regionalen Schwerpunkt auf **Nordafrika und dem Maghreb**, insbesondere **Tunesien**.
+Ich bin Politikwissenschaftler am Lehrstuhl für Politische Theorie und Ideengeschichte der [Universität Rostock](https://www.ipv.uni-rostock.de/lehrstuehle-und-personal/politische-theorie-und-ideengeschichte/mitarbeiterinnen/valerian-thielicke-ma/). Meine Arbeit verbindet **Politische Theorie, Ideengeschichte und Area Studies**, mit einem regionalen Schwerpunkt auf **Nordafrika und dem Maghreb**, insbesondere **Tunesien** und **Marokko**.
 
 Seit 2025 leite ich das von der DFG geförderte Forschungsprojekt **„Politisches Denken der arabischen Linken im Maghreb“** (DFG-Projektnummer 541767981). Das Projekt vergleicht das politische Denken linker politischer Intellektueller „on the ground“ in Tunesien, Marokko, Algerien und Libyen mit der publizierten Intellektuellendebatte.
 
@@ -48,4 +48,4 @@ Meine Dissertation (summa cum laude, Springer VS 2021) analysiert den Konflikt z
 
 Seit 2019 lehre ich Politische Theorie und Ideengeschichte in allen Studienphasen, auf Deutsch und Englisch. 2025 wurde ich für mein Masterseminar zur Comparative Political Theory mit dem Lehrpreis der Wirtschafts- und Sozialwissenschaftlichen Fakultät ausgezeichnet.
 
-Für Anfragen von Medien, Schulen und Einrichtungen der politischen Bildung zu Tunesien und dem Maghreb, politischem Islam und Säkularismus sowie Demokratie und Autoritarismus stehe ich gerne zur Verfügung. Am besten erreichen Sie mich per [E-Mail](mailto:valerian.thielicke-witt@uni-rostock.de).
+Für Anfragen von Medien, Schulen und Einrichtungen der politischen Bildung zu Tunesien, Marokko und dem Maghreb, politischem Islam und Säkularismus sowie Demokratie und Autoritarismus stehe ich gerne zur Verfügung. Am besten erreichen Sie mich per [E-Mail](mailto:valerian.thielicke-witt@uni-rostock.de).
