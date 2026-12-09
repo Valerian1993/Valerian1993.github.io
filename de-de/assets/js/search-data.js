@@ -63,11 +63,11 @@ ninja.data = [{
             window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
           
         },
-      },{id: "news-um-anúncio-simples-em-uma-linha",
-          title: 'Um anúncio simples em uma linha.',
+      },{id: "news-a-simple-inline-announcement",
+          title: 'A simple inline announcement.',
           description: "",
-          section: "Neuigkeiten",},{id: "news-um-anúncio-longo-com-detalhes",
-          title: 'Um anúncio longo com detalhes',
+          section: "Neuigkeiten",},{id: "news-a-long-announcement-with-details",
+          title: 'A long announcement with details',
           description: "",
           section: "Neuigkeiten",handler: () => {
               window.location.href = "/de-de/news/announcement_2/";
