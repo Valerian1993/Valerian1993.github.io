@@ -71,8 +71,8 @@ ninja.data = [{
           description: "",
           section: "Neuigkeiten",handler: () => {
               window.location.href = "/de-de/news/announcement_2/";
-            },},{id: "news-um-anúncio-simples-em-uma-linha-com-markdown-emoji-sparkles-smile",
-          title: 'Um anúncio simples em uma linha com Markdown emoji! :sparkles: :smile:',
+            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
+          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
           section: "Neuigkeiten",},{id: "projects-projeto-1",
           title: 'projeto 1',
