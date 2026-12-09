@@ -4,7 +4,7 @@ layout: about
 title: about
 permalink: /
 description: Dr. Valerian Thielicke-Witt – political theorist at the University of Rostock working on democratic theory, comparative political theory and political thought in North Africa (Tunisia, Maghreb).
-subtitle: Political Theory and History of Ideas · <a href='https://www.ipv.uni-rostock.de/'>University of Rostock</a>
+subtitle: Political Theory and History of Ideas - Comparative Political Theory · <a href='https://www.ipv.uni-rostock.de/'>University of Rostock</a>
 
 profile:
   align: right
