@@ -4,7 +4,7 @@ layout: about
 title: Über mich
 permalink: /
 description: Dr. Valerian Thielicke-Witt – Politikwissenschaftler an der Universität Rostock mit Schwerpunkt Demokratietheorie, Comparative Political Theory und politisches Denken in Nordafrika (Tunesien, Maghreb).
-subtitle: Politische Theorie und Ideengeschichte · <a href='https://www.ipv.uni-rostock.de/'>Universität Rostock</a>
+subtitle: Politische Theorie und Ideengeschichte - Comparative Political Theory · <a href='https://www.ipv.uni-rostock.de/'>Universität Rostock</a>
 
 profile:
   align: right
