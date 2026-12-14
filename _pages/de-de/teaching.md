@@ -10,6 +10,12 @@ nav_order: 4
 
 Seit 2019 lehre ich Politische Theorie und Ideengeschichte am Institut für Politik- und Verwaltungswissenschaften (IPV) der Universität Rostock, von der Einführungsvorlesung und dem Grundkurs bis zum forschungsorientierten Masterseminar, auf Deutsch und Englisch. 2025 erhielt ich den **Lehrpreis der Wirtschafts- und Sozialwissenschaftlichen Fakultät** für mein Masterseminar zur Comparative Political Theory.
 
+<div class="row justify-content-center">
+  <div class="col-sm-8 mt-3 mb-3">
+    {% include figure.liquid loading="eager" path="assets/img/Valerian_Thielicke_Witt_Comparative_Political_Theory_teaching.jpg" class="img-fluid rounded z-depth-1" zoomable=true caption="Valerian Thielicke-Witt acting as Guest lectuerer at the University of Granada teaching Cleavages in North Africa and presenting the results of his PhD Thesis" %}
+  </div>
+</div>
+
 **Betreuung:** 50 Bachelorarbeiten (davon 37 als Erstbetreuer), 17 Masterarbeiten (11 als Erstbetreuer) und 8 Staatsexamensarbeiten (4 als Erstbetreuer). Ich bin berufener Prüfer für die Staatsexamensprüfung Lehramt Sozialkunde in Mecklenburg-Vorpommern.
 
 Die Kursbeschreibungen sind Kurzfassungen auf Grundlage der kommentierten Vorlesungsverzeichnisse des IPV.
