@@ -12,7 +12,7 @@ Seit 2019 lehre ich Politische Theorie und Ideengeschichte am Institut für Poli
 
 <div class="row justify-content-center">
   <div class="col-sm-8 mt-3 mb-3">
-    {% include figure.liquid loading="eager" path="assets/img/Valerian_Thielicke_Witt_Comparative_Political_Theory_teaching.jpg" class="img-fluid rounded z-depth-1" zoomable=true caption="Valerian Thielicke-Witt acting as Guest lectuerer at the University of Granada teaching Cleavages in North Africa and presenting the results of his PhD Thesis" %}
+    {% include figure.liquid loading="eager" path="assets/img/Valerian_Thielicke_Witt_Comparative_Political_Theory_teaching.jpg" class="img-fluid rounded z-depth-1" zoomable=true caption="Valerian Thielicke-Witt als Gastdozent an der Universität Granada zu Cleavages in Nord Afrika" %}
   </div>
 </div>
 
