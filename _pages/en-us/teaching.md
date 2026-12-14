@@ -10,6 +10,12 @@ nav_order: 4
 
 Since 2019 I have taught political theory and the history of political thought at the Institute of Political and Administrative Sciences (IPV) of the University of Rostock, from introductory lectures and basic courses to master's research seminars, in German and English. In 2025 I received the **teaching award of the Faculty of Economic and Social Sciences** for my master's seminar on Comparative Political Theory.
 
+<div class="row justify-content-center">
+  <div class="col-sm-8 mt-3 mb-3">
+    {% include figure.liquid loading="eager" path="assets/img/Valerian_Thielicke_Witt_Comparative_Political_Theory_teaching.jpg" class="img-fluid rounded z-depth-1" zoomable=true caption="Valerian Thielicke-Witt acting as Guest lectuerer at the University of Granada teaching Cleavages in North Africa and presenting the results of his PhD Thesis" %}
+  </div>
+</div>
+
 **Supervision:** 50 bachelor's theses (37 as first supervisor), 17 master's theses (11 as first supervisor) and 8 state examination theses (4 as first supervisor). I am an appointed examiner for the state examination in social studies (Sozialkunde) for teacher training in Mecklenburg-Vorpommern.
 
 Course descriptions are short summaries based on the IPV course catalogues. Course titles are given in their original language.
